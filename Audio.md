@@ -22,8 +22,10 @@ Today we use a software called aeo-light
 
 # Magnetic Handling 
 
+![Film-formats-usages](https://github.com/harrypm/Gugusse-Roller/assets/56382624/8e157066-f536-41a3-bbc7-d767f12c2b0b)
+![images](https://github.com/harrypm/Gugusse-Roller/assets/56382624/ccb90a8f-26be-4738-99b4-3a5b762f3c67)
 
-This is only popular on 8mm / Super8 sound decks which normally do medium trasfer to Composite 625/525 line analouge video or telecine units.
+8mm / Super8 sound decks which normally do medium trasfer to Composite 625/525 line analouge video or telecine units.
 
 
 # External Handling 
