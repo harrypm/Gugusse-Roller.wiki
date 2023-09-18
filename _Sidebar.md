@@ -1,5 +1,3 @@
-- Home 
-
 # Basics
 
 - Identifying Film Types
