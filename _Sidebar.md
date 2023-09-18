@@ -17,8 +17,6 @@
 - [Davinchi Resolve](Davinci-Resolve)
 - [Extracting Audio](Audio)
 
-- Ingest & Timeline Tracking
-
 # Archival 
 
 - Storing Film
