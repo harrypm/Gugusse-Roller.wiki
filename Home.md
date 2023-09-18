@@ -4,6 +4,13 @@ This is a full set of re-worked practical documentation.
 
 Mainly covers the Gugusse Roller Compact, a smaller 3D printed core.
 
+# What is this?
+
+A film scanner based around DIY fabrication via 3D printing, 1 cheep PCB board.
+
+Format: 12-bit DNG (Lossless RAW) 
+
+Its limited to the breadboard style sensor modules that can be deployed with the Rasberry Pi4 SOC, currently using a 12mp Sony IMX sensor, but could be speed up in the future with a Global Shutter Sensor for continous motion capture, rather then 1 fps frame advnace that it uses currently.
 
 # Supported Formats 
 
@@ -21,4 +28,8 @@ Plans for 70mm? no clue for now but would be nice!
 ![image](https://github.com/harrypm/Gugusse-Roller/assets/56382624/9456bf54-fd31-4831-832f-d31bddc8e8a4)
 
 ![image](https://github.com/harrypm/Gugusse-Roller/assets/56382624/1a91fd97-057a-4aaf-9778-e307d8c5e316)
+
+# GUI Control Interface
+
+![image](https://github.com/harrypm/Gugusse-Roller/assets/56382624/3e5adebc-2380-4a25-b79f-61caa2c3d94a)
 
