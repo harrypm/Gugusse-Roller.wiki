@@ -28,7 +28,7 @@ Frame by frame scanning using stadard sensors.
 
 Currently the project has support for 5 gate types.
 
-`8mm` / `Super8` / `9.5mm Pathex` / `16mm` / `35mm`
+`8mm` / `Super8` / `[9.5mm Pathex](https://en.wikipedia.org/wiki/9.5_mm_film)` / `16mm` / `35mm`
 
 Plans for 70mm? no clue for now but would be nice!
 
