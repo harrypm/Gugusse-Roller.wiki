@@ -1,6 +1,6 @@
 # Audio on Film
 
-<img src="https://github.com/harrypm/Gugusse-Roller/assets/56382624/097da0ad-7519-4519-9317-b19f37d378b0" width="758" height=""><img src="https://github.com/harrypm/Gugusse-Roller/assets/56382624/371f84e9-25f2-4a7e-a5c6-5bdb13ab8602" width="400" height="">
+<img src="https://github.com/harrypm/Gugusse-Roller/assets/56382624/097da0ad-7519-4519-9317-b19f37d378b0" width="358" height=""><img src="https://github.com/harrypm/Gugusse-Roller/assets/56382624/371f84e9-25f2-4a7e-a5c6-5bdb13ab8602" width="200" height="">
 
 
 Audio comes in 4 forms.
