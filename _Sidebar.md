@@ -4,8 +4,8 @@
 
 # Hardware
 
-- 3D Printing
-- Control PCB
+- [3D Printing](3D-Printing)
+- [Control PCB](PCB-Fabrication)
 
 # Software 
 
