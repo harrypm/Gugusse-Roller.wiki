@@ -16,8 +16,8 @@
 
 # Post Production
 
-- Davinchi Resolve Setup
-- Extracting Audio
+- [Davinchi Resolve](Davinci-Resolve)
+- [Extracting Audio](Audio)
 
 - Ingest & Timeline Tracking
 
