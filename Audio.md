@@ -5,11 +5,13 @@
 <img src="https://github.com/harrypm/Gugusse-Roller/assets/56382624/371f84e9-25f2-4a7e-a5c6-5bdb13ab8602" width="400" height="">
 
 
-Audio comes in 3 forms.
+Audio comes in 4 forms.
 
-- External - This is CD/DVD for Imax 70mm today or even ADAT/HiFi Cassetes etc
+- External - This is CD/DVD for Imax 70mm today or even ADAT/HiFi Cassetes etc.
 
-- Optical - Waveform is embedded off to the side of the picture image frame
+- Optical - Waveform is embedded off to the side of the picture image frame.
+
+- Digital Optical - QR Code data block style encoding of Dolby DTS sound and data or even PCM data.
 
 - Magnetic - Like a VHS/Cassete tape using linear magnetic edge tracks on the side edge of the film.
 
