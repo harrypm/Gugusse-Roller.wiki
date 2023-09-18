@@ -17,7 +17,10 @@ Audio comes in 4 forms.
 # Optical Handling 
 
 
-Today we use a software called aeo-light
+Today we use a software called [aeo-light](https://github.com/usc-imi/aeo-light/releases) which works on the image sequence.
+
+![image](https://github.com/harrypm/Gugusse-Roller/assets/56382624/ee4601ef-4ba9-4488-9f26-195a72448a1a)
+
 
 
 # Magnetic Handling 
