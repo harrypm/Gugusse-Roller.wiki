@@ -41,7 +41,7 @@ If this is linear tape, then capture via a clean cassete deck in 48khz 32-bit fl
 
 ## Dolby Digital
 
-[Format PDF](https://web.archive.org/web/20210212020654/http://www.hps4000.com/pages/digital/dolby_sr_d_digital.pdf)
+[HPS-4000 DOLBY SR-D DIGITAL Format PDF](https://web.archive.org/web/20210212020654/http://www.hps4000.com/pages/digital/dolby_sr_d_digital.pdf)
 
 Starting circa 1984
 
