@@ -41,6 +41,8 @@ If this is linear tape, then capture via a clean cassete deck in 48khz 32-bit fl
 
 ## Dolby Digital
 
+[Format PDF](https://web.archive.org/web/20210212020654/http://www.hps4000.com/pages/digital/dolby_sr_d_digital.pdf)
+
 Starting circa 1984
 
 Dolby Digital AC-3 uses a QR code in the sprockets, binary 18-bit 48khz 6-channel digital audio streams.
