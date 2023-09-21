@@ -1,5 +1,7 @@
 # Gugusse Compact 
 
+The Gugusse Roller compact uses a fixed core frame, each film format has its own gate, and roller sets that are 3D Printed.
+
 [Downlaod SLT File Set]()
 
 ## Main Core
