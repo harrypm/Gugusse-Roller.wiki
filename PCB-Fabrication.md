@@ -1,5 +1,6 @@
 ## PCB 
 
+
 Rev 2.2
 
 This custum board handels the sensor data from the film sprokects, tension detehtion
@@ -9,13 +10,16 @@ This custum board handels the sensor data from the film sprokects, tension deteh
 
 ## PCBway
 
+
 There is now copmanys like a PCBway allowing for easy on-demand ordering of the fully assembled PCB boards.
 
 
 ## By Hand
 
+
 For those with parts on hand or just enjoy the fun of soldering you can do it by hand and or fabraicate the PCB at home aswell.
 
+[PDF Manual Guide](https://www.deniscarl.com/dokuwiki/lib/exe/fetch.php?media=gugusse_pcb_assembly_1_0.pdf)
 
 ## Gerbers & Schmatics
 
@@ -44,4 +48,3 @@ For those with parts on hand or just enjoy the fun of soldering you can do it by
 | RASPBERRY PI GPIO TALL HEADER       | 1568-1462-ND                   | 1   |                                 |
 | CONN SIL HDR MALE PIN 32POS TIN     | 952-2521-ND                    | 3   | (Buy an extra at least)         |
 | 4mm HEAT SINK                       |                                | 3   | Place ontop of modules          |
-
