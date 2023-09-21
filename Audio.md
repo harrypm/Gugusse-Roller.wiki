@@ -38,3 +38,34 @@ If this is optical disc just dump the data to a ISO file.
 
 If this is linear tape, then capture via a clean cassete deck in 48khz 32-bit float via modern recorders such as a Zoom F3.
 
+
+## Dolby Digital
+
+Starting circa 1984
+
+Dolby Digital AC-3 uses a QR code in the sprockets, binary 18-bit 48khz 6-channel digital audio streams.
+
+I've made my first baby step in trying to extract sound from pictures of 35mm's Dolby Digital track, I counted the bits by manual alignment of guides with Gimp
+
+First conclusions:
+
+it's a 76 rows x 76 rows of bits of per square.
+
+(8x8x4) 256 bits are used by the 4 corner markers
+
+(12x12) 144 bits are used by the center dolby logo
+
+76 x 76 - 256 - 144 = 5376 bits per square
+
+4 squares / frame and 24 fps = 516096 bits/s  (or 504Kb/s)
+
+How much of it is error correction? no idea yet.
+
+Picture is probably left-right inverted, so I'll have to take this into account.
+
+damn lens is not flat enough, I barely could align manually all guides, I will have to figure out a way to flatten it more before sampling... or sampling by smaller chunks with local re-alignment....
+Anyone that has supplemental specs information about this data will be more than welcome to share it!
+
+
+
+
