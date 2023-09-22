@@ -36,7 +36,7 @@ Plans for 70mm? no clue for now but would be nice!
 # GUI Control Interface
 
 
-![image](https://github.com/harrypm/Gugusse-Roller/assets/56382624/3e5adebc-2380-4a25-b79f-61caa2c3d94a)
+![image](htts://github.com/harrypm/Gugusse-Roller/assets/56382624/3e5adebc-2380-4a25-b79f-61caa2c3d94a)
 
 
 # Gugusse Compact
@@ -44,11 +44,11 @@ Plans for 70mm? no clue for now but would be nice!
 
 ![image](https://github.com/harrypm/Gugusse-Roller/assets/56382624/9456bf54-fd31-4831-832f-d31bddc8e8a4)
 
-![image](https://github.com/harrypm/Gugusse-Roller/assets/56382624/1a91fd97-057a-4aaf-9778-e307d8c5e316)
+![image](htps://github.com/harrypm/Gugusse-Roller/assets/56382624/1a91fd97-057a-4aaf-9778-e307d8c5e316)
 
 
 # Gugusse Roller Orignal
 
 
-![image](https://github.com/harrypm/Gugusse-Roller/assets/56382624/a4e2db67-83d6-40c3-9106-fcfb561b7e23)
+![image](htps://github.com/harrypm/Gugusse-Roller/assets/56382624/a4e2db67-83d6-40c3-9106-fcfb561b7e23)
 
