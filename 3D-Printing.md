@@ -75,13 +75,23 @@ Each film medium size type has its own Flywheels or "rollers" there is 8 of each
 
 Notes: 50% Infill / PETG 
 
+35mm
+
 <img src="assets/images/3D-Printed-Parts/35mm-flywheel.png" width="400" height="">
+
+28mm
 
 <img src="assets/images/3D-Printed-Parts/28mm-flywheel.png" width="400" height="">
 
+16mm
+
 <img src="assets/images/3D-Printed-Parts/16mm-flywheel.png" width="400" height="">
 
+8mm/Super8
+
 <img src="assets/images/3D-Printed-Parts/8mm-flywheel.png" width="400" height="">
+
+9.5mm
 
 <img src="assets/images/3D-Printed-Parts/9.5mm-flywheel.png" width="400" height="">
 
