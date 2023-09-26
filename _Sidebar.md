@@ -9,8 +9,8 @@
 
 # Software 
 
-- Rasberry Pi Setup
-- Gugusse GUI
+- [Raspberry Pi Setup](PI4-Setup-Guide)
+- [Gugusse GUI](GUI-Software)
 
 # Post Production
 
@@ -19,4 +19,8 @@
 
 # Archival 
 
-- Storing Film
+- [Storing Film](Film-Storage-Archival)
+
+# Contact & Community
+
+- [Community](Community)
