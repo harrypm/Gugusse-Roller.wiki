@@ -3,7 +3,7 @@
 
 Rev 2.2
 
-This custum board handels the sensor data from the film sprokects, tension detehtion
+This custom board handles the sensor data from the film sprockets,  tension detention
 
 <img src="https://www.deniscarl.com/dokuwiki/lib/exe/fetch.php?w=600&tok=621248&media=completedpcb2.jpg"  width="600" height="">
 
@@ -11,17 +11,18 @@ This custum board handels the sensor data from the film sprokects, tension deteh
 ## PCBway
 
 
-There is now copmanys like a PCBway allowing for easy on-demand ordering of the fully assembled PCB boards.
+There is now company's like a PCBway allowing for easy on-demand ordering of the fully assembled PCB boards.
+
+You can order though the PCBway [here]()
 
 
 ## By Hand
 
-
-For those with parts on hand or just enjoy the fun of soldering you can do it by hand and or fabraicate the PCB at home aswell.
+For those with parts on hand or just enjoy the fun of soldering you can do it by hand and or fabricate the PCB at home as well.
 
 [PDF Manual Guide](https://www.deniscarl.com/dokuwiki/lib/exe/fetch.php?media=gugusse_pcb_assembly_1_0.pdf)
 
-## Gerbers & Schmatics
+## Gerber's & Schematics
 
 
 [GugusseRoller_Gerbers.zip](https://github.com/harrypm/Gugusse-Roller/files/12680088/GugusseRoller_2019-07-25b.zip)
@@ -29,7 +30,7 @@ For those with parts on hand or just enjoy the fun of soldering you can do it by
 ![GugusseRoller](https://github.com/harrypm/Gugusse-Roller/assets/56382624/5466c422-b614-4a21-8ecb-5687aa94b5be)
 
 
-## Bill of Meterials
+## Bill of Materials
 
 | ITEM                                | DIGIKEY PART #                 | QTY | NOTES                           |
 |-------------------------------------|--------------------------------|-----|---------------------------------|
