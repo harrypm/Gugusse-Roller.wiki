@@ -68,6 +68,6 @@ Picture is probably left-right inverted, so I'll have to take this into account.
 damn lens is not flat enough, I barely could align manually all guides, I will have to figure out a way to flatten it more before sampling... or sampling by smaller chunks with local re-alignment....
 Anyone that has supplemental specs information about this data will be more than welcome to share it!
 
-
+## Sony Dynamic Digital Sound (SDDS) 
 
 
