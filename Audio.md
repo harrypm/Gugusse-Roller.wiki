@@ -47,6 +47,8 @@ Starting circa 1984
 
 Dolby Digital AC-3 uses a QR code in the sprockets, binary 18-bit 48khz 6-channel digital audio streams.
 
+Denis Carl Notes:
+
 I've made my first baby step in trying to extract sound from pictures of 35mm's Dolby Digital track, I counted the bits by manual alignment of guides with Gimp
 
 First conclusions:
@@ -70,4 +72,4 @@ Anyone that has supplemental specs information about this data will be more than
 
 ## Sony Dynamic Digital Sound (SDDS) 
 
-
+Info yet to be added
