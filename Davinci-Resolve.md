@@ -11,8 +11,8 @@ It has a powerful set of software tools for doing processing, and procucing loss
 
 # Import of DNG Sequance
 
+https://jayaretv.com/tips/import-image-sequence-in-davinci-resolve/
 
-''''''''''
 
 # Using Plannar Tracker
 
